@@ -1,0 +1,11 @@
+sources:
+  - source_name: sf_bidm_work_prd_sf_dmacct
+    table: claims
+    columns:
+      - name: string_column_1
+      - name: string_column_2
+
+  - source_name: sf_bidm_work_prd_sf_dmacct
+    table: policies
+    columns:
+      - name: string_column_3
